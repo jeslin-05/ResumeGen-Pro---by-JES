@@ -1,0 +1,5 @@
+{
+  "name": "ResumeGen Pro",
+  "description": "An AI-powered ATS resume scanner and builder that analyzes your resume against job descriptions to provide scoring, feedback, and optimization.",
+  "requestFramePermissions": []
+}
